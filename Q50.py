@@ -1,7 +1,7 @@
 # Q50: Create a simple user-defined package containing two modules and import functions from both modules.
 
 from Q50package.basic_ops import add, multiply
-from Q50package.advanced_ops import power, square_root
+from Q50package.adv_ops import power, square_root
 
 
 def main():
