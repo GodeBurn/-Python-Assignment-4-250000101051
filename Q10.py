@@ -20,6 +20,5 @@ def main():
         print(f"math.sqrt({number}) = {round(math.sqrt(number), 4)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -24,6 +24,5 @@ def main():
     print(f"Factorial of {number} = {calculate_factorial(number)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -18,6 +18,5 @@ def main():
     book_ticket(seat_class=seat, passenger_name=name, destination=city)
 
 
-if __name__ == "__main__":
-    main()
+main()
 

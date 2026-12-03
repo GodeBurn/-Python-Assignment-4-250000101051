@@ -28,6 +28,5 @@ def main():
     print(f"Sum of entered numbers = {sum_all(*numbers)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -18,6 +18,5 @@ def main():
     print(f"pow({base}, {exponent}) = {pow(base, exponent)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

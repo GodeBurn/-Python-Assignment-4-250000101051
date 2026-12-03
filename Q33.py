@@ -29,6 +29,5 @@ def main():
     print(f"Largest element in {numbers} is {largest}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -27,6 +27,5 @@ def main():
     print(f"Largest element: {largest_value}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -23,6 +23,5 @@ def main():
     print(f"str() result:   {str_value!r} -> type: {type(str_value).__name__}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

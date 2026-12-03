@@ -19,6 +19,5 @@ def main():
     print(f"Surface area of sphere = {round(surface_area, 4)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

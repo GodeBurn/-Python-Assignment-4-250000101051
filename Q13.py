@@ -24,6 +24,5 @@ def main():
     print(f"Area of the circle = {round(area, 4)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

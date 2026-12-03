@@ -19,6 +19,5 @@ def main():
     print(f"LCM of {num1} and {num2} = {lcm_value}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

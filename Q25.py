@@ -16,6 +16,5 @@ def main():
     print(f"Length of the string: {length}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -25,6 +25,5 @@ def main():
         print(f"tan({angle_deg} deg) = {round(tangent_val, 6)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -26,6 +26,5 @@ def main():
     print(f"Total amount with tax: {round(total, 2)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

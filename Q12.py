@@ -19,6 +19,5 @@ def main():
     display_sum(first, second)
 
 
-if __name__ == "__main__":
-    main()
+main()
 

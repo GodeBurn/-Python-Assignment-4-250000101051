@@ -20,6 +20,5 @@ def main():
     print(f"{number} is {result}.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

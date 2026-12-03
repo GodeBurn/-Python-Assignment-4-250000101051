@@ -26,6 +26,5 @@ def main():
     print(f"Lowercase letters: {lower_total}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

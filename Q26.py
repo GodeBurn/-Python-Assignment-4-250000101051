@@ -19,6 +19,5 @@ def main():
     print(f"Product = {product}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

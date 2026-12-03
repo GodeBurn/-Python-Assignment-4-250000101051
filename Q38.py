@@ -16,6 +16,5 @@ def main():
     print(f"After function:   {message}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

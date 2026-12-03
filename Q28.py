@@ -25,6 +25,5 @@ def main():
     print(f"Total Amount = {round(principal + interest, 2)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

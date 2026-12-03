@@ -20,6 +20,5 @@ def main():
     print(f"Five random integers between {low} and {high}: {random_numbers}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

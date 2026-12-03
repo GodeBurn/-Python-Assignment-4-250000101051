@@ -15,6 +15,5 @@ def main():
     print(f"Hexadecimal: {hex(number)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -26,6 +26,5 @@ def main():
     print(f"Outside function -> Payable amount: {payable}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

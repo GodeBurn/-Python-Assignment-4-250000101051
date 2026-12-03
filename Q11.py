@@ -14,6 +14,5 @@ def main():
     display_welcome(user_name)
 
 
-if __name__ == "__main__":
-    main()
+main()
 

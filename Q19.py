@@ -20,6 +20,5 @@ def main():
         print(f"{user_text!r} is not a palindrome.")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

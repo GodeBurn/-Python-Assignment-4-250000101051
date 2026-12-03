@@ -22,6 +22,5 @@ def main():
     print(f"Minimum value: {minimum_value}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

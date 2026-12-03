@@ -81,6 +81,5 @@ def main():
                 sys.modules.pop(mod_name, None)
 
 
-if __name__ == "__main__":
-    main()
+main()
 

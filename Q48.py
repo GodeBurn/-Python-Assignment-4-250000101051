@@ -18,6 +18,5 @@ def main():
     print(f"Result of sqrt(a^2 + b^2) + sin(angle) = {round(result, 4)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

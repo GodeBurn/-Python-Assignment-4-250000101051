@@ -24,6 +24,5 @@ def main():
     print(f"Counter after second call: {counter}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

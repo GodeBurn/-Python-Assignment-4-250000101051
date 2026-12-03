@@ -19,6 +19,5 @@ def main():
     print(f"Sum of elements: {total}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

@@ -25,6 +25,5 @@ def main():
     describe_student(name, age, course)
 
 
-if __name__ == "__main__":
-    main()
+main()
 

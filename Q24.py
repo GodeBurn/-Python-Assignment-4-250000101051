@@ -22,6 +22,5 @@ def main():
     print(f"Number of vowels: {total_vowels}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

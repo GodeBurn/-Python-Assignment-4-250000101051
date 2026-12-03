@@ -19,6 +19,5 @@ def main():
     print(f"Factorial of {number} is {result}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 

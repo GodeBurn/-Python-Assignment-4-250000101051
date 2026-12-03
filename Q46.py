@@ -19,6 +19,5 @@ def main():
     print(f"m.pi = {round(m.pi, 4)}")
 
 
-if __name__ == "__main__":
-    main()
+main()
 
