@@ -1,6 +1,6 @@
 # Q43: Import the math module and calculate the square root and factorial of a number.
 
-import Q41squaremodule.py
+import math
 
 def main():
     try:
