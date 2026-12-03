@@ -4,7 +4,6 @@ from math import sqrt
 
 
 def main():
-    """Use only the imported sqrt() function without prefixing math."""
     try:
         number = float(input("Enter a non-negative number: "))
     except ValueError:
@@ -16,8 +15,4 @@ def main():
         return
 
     print(f"Square root of {number} = {round(sqrt(number), 4)}")
-
-
-if __name__ == "__main__":
-    main()
-
+main()
