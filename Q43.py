@@ -17,4 +17,4 @@ def main():
     print(f"Square root of {number} = {round(root, 4)}")
     print(f"Factorial of {number} = {fact}")
 
- main()
+main()
