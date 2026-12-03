@@ -1,5 +1,5 @@
 # Q42: Create a module containing functions for addition, subtraction, multiplication and division.
-import arithmeticmodule
+import Q42arithmeticmodule
 
 def main():
     try:
