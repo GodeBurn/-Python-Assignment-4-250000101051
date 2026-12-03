@@ -8,7 +8,7 @@ def main():
         print("Error: Please enter a valid number.")
         return
 
-    result = square_module.square(number)
+    result = Q41squaremodule.square(number)
     print(f"Square of {number} = {result}")
 
 main()
